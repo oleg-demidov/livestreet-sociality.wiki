@@ -17,7 +17,7 @@
 
 * Vkontakte
 * Odnoklassniki
-* Facebook
+* [Facebook](https://github.com/olezhikz/livestreet-sociality/wiki/Facebook)
 * Twitter
 * Instagram
 * Mailru
